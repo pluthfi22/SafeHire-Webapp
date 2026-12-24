@@ -1,0 +1,14 @@
+@import './fonts.css';
+@import './tailwind.css';
+@import './theme.css';
+
+@keyframes client-logos-right {
+  from { transform: translateX(calc(-12 * var(--logo-tile-width))); }
+  to { transform: translateX(0); }
+}
+
+@keyframes safehire-table-shuttle {
+  0%, 100% { background-position: 0 100%; opacity: 0; }
+  12%, 88% { opacity: 0.85; }
+  50% { background-position: 0 0; opacity: 1; }
+}
