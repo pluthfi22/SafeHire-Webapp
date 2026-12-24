@@ -1,0 +1,10 @@
+{
+  "description": "Streamlines B2B recruitment by showcasing Safe Hire's hiring solutions with clear process steps, client trust signals, and easy contact for enterprise users.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
